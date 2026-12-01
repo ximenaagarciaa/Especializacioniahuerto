@@ -79,6 +79,20 @@ def registrar_consulta(vectorstore, pregunta: str, k: int ) -> dict:
     #Etapa 3: Generación de la respuesta con Gemini
     with medir(tiempos, "generacion"):
         respuesta = chat_model.invoke(prompt)
+    ##xg
+    # Limpiar respuesta (por si viene estructurada)
+    if isinstance(respuesta.content, list):
+    # Caso Gemini a veces devuelve lista de partes
+        texto_respuesta = ""
+    for parte in respuesta.content:
+        if isinstance(parte, dict) and "text" in parte:
+            texto_respuesta += parte["text"]
+        elif hasattr(parte, "text"):
+            texto_respuesta += parte.text
+        else:
+            texto_respuesta += str(parte)
+    else:
+        texto_respuesta = respuesta.content
     
     #respuesta tiene usage_metadata -> tokens se gastaron. 
     #respuesta["usage_metadata"]["input_tokens"], respuesta["usage_metadata"]["output_tokens"]
@@ -102,7 +116,7 @@ def registrar_consulta(vectorstore, pregunta: str, k: int ) -> dict:
         "timestamp": datetime.now(timezone.utc).isoformat(),
         "pregunta": pregunta,
         "k": k,
-        "respuesta_generada": respuesta.content,
+        "respuesta_generada": texto_respuesta,  ##respuesta.content,
         "citas_disponibles": citas,
         "tiempo_ms": {etapa: round(seg * 1000, 2) for etapa, seg in tiempos.items()},
         "tiempo_total_ms": round(sum(tiempos.values()) * 1000, 2),
@@ -124,14 +138,13 @@ def guardar_registro_jsonl(registro: dict, ruta_archivo: str = "registro_latenci
 
 if __name__ == "__main__":
     CARPETA_DB = "vectorstore_huerto"
-    K = 6
+    K = 4
     vs = cargar_vectorstore(CARPETA_DB)
-    pregunta = "¿Que distancia de surco?"
+    pregunta = "¿que variedades de zapallo italiano hay?"
     
 
     registro = registrar_consulta(vs, pregunta, K)
     #print(registro)
-
     guardar_registro_jsonl(registro)
 
     """

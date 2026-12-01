@@ -42,7 +42,7 @@ def verificar_integridad(chunks, corpus_original):
 """
 Recibir un corpus/texto dividirlo, calcular el embedding, y guardar el corpus en mi vector store
 """
-def indexar_corpus(corpus, persist_directory, chunk_size=200, chunk_overlap=30, es_documento=False):
+def indexar_corpus(corpus, persist_directory, chunk_size=450, chunk_overlap=60, es_documento=False):
     #Dividir en fragmentos más pequeños corpus/texto
     splitter = RecursiveCharacterTextSplitter( #Configuración para la división
         chunk_size=chunk_size,
@@ -154,8 +154,8 @@ def formatear_contexto(chunks_recuperados):
    
     for i, doc in enumerate(chunks_recuperados, start=1):
         #Si el chunk no se indexó con metadata["fuente"], devolverá "desconocida"
-        fuente = doc.metadata.get("fuente", "desconocida") #"manual_de_usuario.txt"
-        lineas.append(f"[{i}] {doc.page_content}") # [1] "El usuario puede iniciar 3 veces sesión"
+        fuente = doc.metadata.get("fuente", "desconocida") #"zapallo.txt"
+        lineas.append(f"[{i}] {doc.page_content}") # [1] "pregunta de usuario"
         citas[i] = fuente #{1: "manual_de_usuario.txt"}
 
     contexto = "\n\n".join(lineas)
@@ -190,6 +190,8 @@ def inspeccionar_chunks(vectorstore):
         print(f"Fuente/Meta: {meta}")
         resumen = texto.replace("\n", " ")[:100] #Quita los saltos de línea y obten solo los primeros 100 caracteres
         print(f"Contenido: {resumen}...")
+
+
 if __name__ == "__main__":
     #Constante
     CARPETA_DB = "vectorstore_huerto"
@@ -240,11 +242,11 @@ if __name__ == "__main__":
     #     print(r.page_content)
 
     #Instalación adicional si queremos leer pdf, docs, etc
-    #with open("zapallo_italiano.txt", "r", encoding="utf-8") as f: #r: read, a: append, w: write
-     #   contenido = f.read()
+    with open("Zapallo_Italiano_manual_hortalizas.txt", "r", encoding="utf-8") as f: #r: read, a: append, w: write
+        contenido = f.read()
 
-    #documentos = [Document(page_content=contenido, metadata={"fuente": "zapallo_italiano.txt", "fecha": "2026-11-18"})]
-    #indexar_corpus(corpus=documentos, persist_directory=CARPETA_DB, chunk_size=250, chunk_overlap=35, es_documento=True)
+    documentos = [Document(page_content=contenido, metadata={"fuente": "Zapallo_Italiano_manual_hortalizas.txt", "fecha": "2026-11-29"})]
+    indexar_corpus(corpus=documentos, persist_directory=CARPETA_DB, chunk_size=450, chunk_overlap=60, es_documento=True)
 
     #indexar_corpus(documentos, CARPETA_DB, es_documento=True) #comentado para que no vuelvan a ingresar el manual de usuario en su vs
     vs = cargar_vectorstore(CARPETA_DB)
@@ -253,8 +255,8 @@ if __name__ == "__main__":
     #print("IDs almacenados: ", datos["ids"])
     #print("Chunks almacenados: ", datos["documents"])
     #print("Chunks indexados: ", len(datos["ids"]))
-    retriever = vs.as_retriever(search_kwargs={"k": 2})
-    chunks_recuperados = retriever.invoke("¿cual es la Distancia de plantación ?")
+    #retriever = vs.as_retriever(search_kwargs={"k": 2})
+    #chunks_recuperados = retriever.invoke("¿cual es la Distancia de plantación ?")
 
     #contexto, citas = formatear_contexto(chunks_recuperados)
    # print("--CONTEXTO FORMATEADO--")
@@ -262,7 +264,7 @@ if __name__ == "__main__":
    # print("--DICCIONARIO DE CITAS--")
    # print(citas)
 
-    inspeccionar_chunks(vs)
+    #inspeccionar_chunks(vs)
 
     #consulta: "Cuáles son los errores de credenciales inválidas?"
     #ids_relevantes = {"a4bc644f-ffa9-4219-94b2-5fd7cff518be"}

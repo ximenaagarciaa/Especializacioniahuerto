@@ -1,0 +1,90 @@
+17. TOMATE
+
+En la actualidad, el tomate es el principal cultivo hortícola del país en cuanto a superficie, ocupando alrededor de 20.000 hectáreas. De éstas, aproximadamente la mitad corresponden a tomate industrial, siendo los productos elaborados por la agroindustria la principal forma de exportación.
+
+El resto de la superficie se destina a tomate para consumo en fresco, siendo éste el principal propósito en la Región de Coquimbo, especialmente como producto fuera de temporada.
+
+17.1. Necesidades de clima y suelo
+
+El tomate se produce bien en condiciones de clima templado, con temperaturas moderadas y diferencias térmicas entre noche y día, no tolerando heladas.
+
+En cuanto a suelos, este cultivo acepta una gran variedad, registrándose como medianamente tolerante a la salinidad.
+
+17.2. Variedades
+
+En tomate existe un gran desarrollo de variedades con diferentes características y adaptadas a diferentes situaciones y propósitos. De este modo, hay variedades desarrolladas para consumo fresco al aire libre, consumo fresco de invernadero, para industria, etc.
+
+Una distinción importante es desde el punto de vista del hábito de crecimiento de las plantas:
+
+- Variedades indeterminadas: Las plantas mantienen en forma indefinida un punto de crecimiento en el ápice de los brotes, lo que les da un carácter "guiador", siendo las más aptas para cultivo conducido.
+
+- Variedades determinadas: Los brotes, luego de un número determinado de hojas, finalizan en una inflorescencia y no continúan creciendo, dando una planta más compacta y de tipo arbustivo. Son las más recomendadas para cultivo sin conducción.
+
+También existen variedades "semideterminadas".
+
+Los principales requisitos de las variedades para consumo fresco son:
+- Resistencia a enfermedades (Fusarium, Verticillium, nematodos Meloidogyne, Virus del Mosaico del Tomate). La mayoría de las variedades ofrecidas reúnen estos requisitos (VF).
+- Alto potencial de rendimiento (especialmente híbridos).
+- Buena calidad organoléptica (forma redonda, liso, color rojo uniforme, buen sabor y aroma).
+- Buena conservación post-cosecha (variedades "larga vida", "semi larga vida", con genes RIN o NOR que inhiben el ablandamiento).
+
+17.3. Época de establecimiento
+
+La época de establecimiento varía dependiendo de la zona de cultivo y del propósito de la producción. El trasplante se hace en las siguientes épocas:
+
+- Primores: abril - mayo (zonas muy abrigadas o invernaderos).
+- Época normal: pasando las heladas (sep - nov).
+- Cultivo tardío: 3 a 4 meses antes del inicio estimado de cosecha (Ejemplo: trasplante en diciembre para iniciar la cosecha en mayo).
+
+El almácigo debe hacerse 1 a 2 meses antes del trasplante en época normal y 1 a 2 meses antes en el cultivo para primor y para tarde.
+
+17.4. Densidad y distribución de plantas
+
+Existe una gran diversidad de arreglos y densidades de plantas, según sea el método de cultivo (botado o conducido) y si se usan hileras simples (HS) o dobles (HD).
+
+El sistema botado se utiliza por lo regular con variedades de crecimiento determinado, mientras que la conducción en altura se hace fundamentalmente con variedades de crecimiento indeterminado.
+
+Un sistema de conducción puede ser el llamado sistema holandés (hebras de alambre a unos 2 m de altura, con pitas plásticas para afirmar las plantas).
+
+Distancias orientativas (en metros):
+- Botado: 1,2 - 1,5 · 0,25 - 0,4
+- Encoliguado: 0,6 - 0,8 · 0,30 - 0,4
+- Holandés HS: 1,0 - 1,2 · 0,25 - 0,3
+- Holandés HD: 1,5 - 1,8 · 0,25 - 0,4
+
+Densidad de plantas: 20.000 a 30.000 plantas/ha en sistema botado; 30.000 a 40.000 plantas/ha en tomate conducido.
+
+17.5. Fertilización
+
+La fertilización depende en gran medida de la condición tecnológica y el rendimiento potencial.
+
+Pauta de referencia:
+
+Situación tecnológica | Nitrógeno | Fósforo | Potasio (U/ha)
+Variedad no híbrida, rendimiento esperado 45-55 ton/ha | 100-150 | 60-90 | 0-100
+Híbridos determinados, rendimiento esperado 80-90 ton/ha | 200-300 | 90-120 | 200-300
+Híbridos indeterminados, rendimiento esperado sobre 120 ton/ha | 350-450 | 300-400 | 400-600
+
+Parcialización: fósforo y potasio en preparación de suelo; nitrógeno (y potasio en híbridos) en varias parcialidades según el ciclo del cultivo. En sistemas de alto rendimiento se recomienda riego por goteo y fertirrigación.
+
+17.6. Enfermedades
+
+Hongos del suelo (Fusarium oxysporum, Verticillium, Rhizoctonia solani, Fusarium solani, Phytophthora capsici, Pyrenochaeta lycopersici): Control principalmente por variedades resistentes (VF), rotación, fungicidas al cuello en trasplante y, en casos graves, fumigación.
+
+Hongos del follaje: Tizón tardío (Phytophthora infestans), tizón temprano (Alternaria solani), oidio (Leveillula taurica), pudrición gris (Botrytis). Control con fungicidas (Mancozeb, Ridomil, Bravo, Afugan, Bayleton, Captan, Rovral, etc.), alternando productos y manejando humedad/densidad.
+
+Bacterias: Cancro bacteriano (Clavibacter michiganense) y médula negra (Pseudomonas corrugata). Control preventivo (semilla sana, eliminar focos, bactericidas como oxicloruro de cobre, Kasumin, Estreptoplus).
+
+Virosis: Mosaico del Tomate (TMV), Estría negra, Marchitez manchada (TSWV), Mosaico del Pepino (CMV). Solo medidas preventivas (variedades resistentes, semilla sana, control de vectores, eliminación de plantas enfermas).
+
+17.7. Plagas
+
+La principal plaga es la polilla del tomate (Tuta absoluta). La larva produce daño en hojas, frutos, tallos y flores. Monitoreo con trampas (umbral orientativo ~100 machos/trampa/día). Control integrado: eliminar rastrojo y hospederos, aplicaciones de insecticidas con acción translaminar (Permetrina, Cyfluthrin, Fenvalerato, Dichlorvos, Deltametrina, Clorhidrato de Cartap, Lambdacihalotrina, etc.), rotando grupos químicos, respetando carencias y usando alto volumen de agua.
+
+17.8. Antecedentes productivos en la Región de Coquimbo
+
+Normalmente la Región de Coquimbo ha tenido una participación cercana al 10% de la superficie nacional, siendo de gran importancia las producciones fuera de temporada (temprano o tarde) que se realizan tanto al aire libre como bajo plástico. Cuando las producciones son al aire libre, es común que el nivel tecnológico sea bajo, obteniéndose rendimientos deficientes. Esta situación puede mejorar incorporando técnicas como nuevas variedades, conducción y fertirrigación.
+
+En ensayos de variedades en sistema botado se obtuvieron rendimientos de 35 a 68 ton/ha. Con híbridos y alta fertilización se superaron los 70 ton/ha. Con conducción y poda al aire libre se alcanzaron rendimientos de 60 a más de 120 ton/ha, similares a los de invernadero.
+
+Fuente: Manual de Producción de Hortalizas - INDAP-PRODECOP, INIA Intihuasi, 1998.

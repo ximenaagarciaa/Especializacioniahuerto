@@ -178,6 +178,6 @@ def ejecutar_consulta(vectorstore, pregunta: str, k: int=3):
 
 if __name__ == "__main__":
     CARPETA_DB = "vectorstore_huerto"
-    K = 3
+    K = 4
     vs = cargar_vectorstore(CARPETA_DB)
-    ejecutar_consulta(vs, "¿¿cual es la Distancia de plantación ?", 3)
+    ejecutar_consulta(vs, "¿que variedades de zapallo italiano hay?", 4)

@@ -14,7 +14,7 @@ load_dotenv()
 CARPETA_DB = "vectorstore_huerto"
 #borra el vs
 vs = cargar_vectorstore(CARPETA_DB)
-#vs.delete_collection()
+vs.delete_collection()
 
 datos = vs.get()
  

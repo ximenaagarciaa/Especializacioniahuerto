@@ -48,6 +48,11 @@ El soft-prompting tampoco se considera necesario, ya que el proyecto no requiere
 
 Para implementar la estrategia RAG se requiere construir y mantener un corpus documental que combine información técnica de horticultura con los antecedentes particulares del huerto familiar.
 El corpus se organizará en dos fuentes principales:
+
+Para GATE 2: 
+Fuente 1: conocimiento técnico
+Documentos sobre la variedad de Zapallo italiano
+Para Gate 3 
 Fuente 1: conocimiento técnico
 Documentos sobre preparación de suelo, siembra, trasplante, asociaciones y rotación de cultivos, requerimientos de las plantas, identificación y manejo de plagas, fertilización y cosechas.
 Fuente 2: historial del huerto
