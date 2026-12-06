@@ -1,9 +1,9 @@
-name: proyecto-clase                # Prefijo para nombrar contenedores y la red privada
+name: proyecto-huertoia                # Prefijo para nombrar contenedores y la red privada
 
 services:                           # Lista de contenedores que forman la aplicación
   api:                              # Nombre del primer servicio (será su host en la red)
     build: .                        # Busca el Dockerfile en la carpeta raíz actual
-    image: api-clase:0.3            # Nombre y versión fija para la imagen resultante
+    image: api-clase:0.1            # Nombre y versión fija para la imagen resultante
     environment:                    # Variables inyectadas al arrancar (fuera de la imagen)
       GEMINI_API_KEY: ${GEMINI_API_KEY:-}
       ENTORNO: ${ENTORNO:-desarrollo}
